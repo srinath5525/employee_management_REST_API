@@ -1,0 +1,711 @@
+{
+  "employee": [
+    {
+      "id": 1,
+      "name": "Srinath",
+      "department": "TECH",
+      "role": "Junior Developer",
+      "salary": "40000"
+    },
+    {
+      "id": 2,
+      "name": "Rekha",
+      "department": "HR",
+      "role": "HR Executive",
+      "salary": "35000"
+    },
+    {
+      "id": 3,
+      "name": "Arjun",
+      "department": "FINANCE",
+      "role": "Accountant",
+      "salary": "45000"
+    },
+    {
+      "id": 4,
+      "name": "Meera",
+      "department": "MARKETING",
+      "role": "Marketing Associate",
+      "salary": "38000"
+    },
+    {
+      "id": 5,
+      "name": "Karthik",
+      "department": "TECH",
+      "role": "Senior Developer",
+      "salary": "60000"
+    },
+    {
+      "id": 6,
+      "name": "Divya",
+      "department": "SALES",
+      "role": "Sales Executive",
+      "salary": "37000"
+    },
+    {
+      "id": 7,
+      "name": "Rahul",
+      "department": "TECH",
+      "role": "UI Designer",
+      "salary": "42000"
+    },
+    {
+      "id": 8,
+      "name": "Sneha",
+      "department": "HR",
+      "role": "Recruiter",
+      "salary": "36000"
+    },
+    {
+      "id": 9,
+      "name": "Vikram",
+      "department": "FINANCE",
+      "role": "Financial Analyst",
+      "salary": "48000"
+    },
+    {
+      "id": 10,
+      "name": "Ananya",
+      "department": "MARKETING",
+      "role": "Content Writer",
+      "salary": "34000"
+    },
+    {
+      "id": 11,
+      "name": "Prakash",
+      "department": "TECH",
+      "role": "Backend Developer",
+      "salary": "52000"
+    },
+    {
+      "id": 12,
+      "name": "Lakshmi",
+      "department": "HR",
+      "role": "HR Manager",
+      "salary": "55000"
+    },
+    {
+      "id": 13,
+      "name": "Suresh",
+      "department": "FINANCE",
+      "role": "Auditor",
+      "salary": "47000"
+    },
+    {
+      "id": 14,
+      "name": "Pooja",
+      "department": "MARKETING",
+      "role": "SEO Specialist",
+      "salary": "39000"
+    },
+    {
+      "id": 15,
+      "name": "Manoj",
+      "department": "SALES",
+      "role": "Sales Manager",
+      "salary": "58000"
+    },
+    {
+      "id": 16,
+      "name": "Geetha",
+      "department": "TECH",
+      "role": "Frontend Developer",
+      "salary": "43000"
+    },
+    {
+      "id": 17,
+      "name": "Ajay",
+      "department": "HR",
+      "role": "Talent Acquisition",
+      "salary": "37000"
+    },
+    {
+      "id": 18,
+      "name": "Nisha",
+      "department": "FINANCE",
+      "role": "Payroll Specialist",
+      "salary": "41000"
+    },
+    {
+      "id": 19,
+      "name": "Ravi",
+      "department": "MARKETING",
+      "role": "Brand Strategist",
+      "salary": "46000"
+    },
+    {
+      "id": 20,
+      "name": "Shalini",
+      "department": "SALES",
+      "role": "Sales Coordinator",
+      "salary": "35000"
+    },
+    {
+      "id": 21,
+      "name": "Deepak",
+      "department": "TECH",
+      "role": "DevOps Engineer",
+      "salary": "54000"
+    },
+    {
+      "id": 22,
+      "name": "Priya",
+      "department": "HR",
+      "role": "Compensation Analyst",
+      "salary": "42000"
+    },
+    {
+      "id": 23,
+      "name": "Santosh",
+      "department": "FINANCE",
+      "role": "Treasury Analyst",
+      "salary": "50000"
+    },
+    {
+      "id": 24,
+      "name": "Bhavana",
+      "department": "MARKETING",
+      "role": "Social Media Manager",
+      "salary": "44000"
+    },
+    {
+      "id": 25,
+      "name": "Varun",
+      "department": "SALES",
+      "role": "Business Development",
+      "salary": "47000"
+    },
+    {
+      "id": 26,
+      "name": "Harini",
+      "department": "TECH",
+      "role": "QA Engineer",
+      "salary": "41000"
+    },
+    {
+      "id": 27,
+      "name": "Naveen",
+      "department": "HR",
+      "role": "HR Coordinator",
+      "salary": "33000"
+    },
+    {
+      "id": 28,
+      "name": "Kavya",
+      "department": "FINANCE",
+      "role": "Budget Analyst",
+      "salary": "46000"
+    },
+    {
+      "id": 29,
+      "name": "Sanjay",
+      "department": "MARKETING",
+      "role": "PR Specialist",
+      "salary": "42000"
+    },
+    {
+      "id": 30,
+      "name": "Ishita",
+      "department": "SALES",
+      "role": "Account Executive",
+      "salary": "39000"
+    },
+    {
+      "id": 31,
+      "name": "Raghav",
+      "department": "TECH",
+      "role": "Cloud Engineer",
+      "salary": "56000"
+    },
+    {
+      "id": 32,
+      "name": "Anjali",
+      "department": "HR",
+      "role": "HR Assistant",
+      "salary": "32000"
+    },
+    {
+      "id": 33,
+      "name": "Mahesh",
+      "department": "FINANCE",
+      "role": "Investment Analyst",
+      "salary": "53000"
+    },
+    {
+      "id": 34,
+      "name": "Swathi",
+      "department": "MARKETING",
+      "role": "Graphic Designer",
+      "salary": "37000"
+    },
+    {
+      "id": 35,
+      "name": "Roshan",
+      "department": "SALES",
+      "role": "Sales Analyst",
+      "salary": "40000"
+    },
+    {
+      "id": 36,
+      "name": "Chitra",
+      "department": "TECH",
+      "role": "Mobile Developer",
+      "salary": "48000"
+    },
+    {
+      "id": 37,
+      "name": "Ashok",
+      "department": "HR",
+      "role": "Training Specialist",
+      "salary": "45000"
+    },
+    {
+      "id": 38,
+      "name": "Neha",
+      "department": "FINANCE",
+      "role": "Risk Analyst",
+      "salary": "52000"
+    },
+    {
+      "id": 39,
+      "name": "Ramesh",
+      "department": "MARKETING",
+      "role": "Market Researcher",
+      "salary": "43000"
+    },
+    {
+      "id": 40,
+      "name": "Vidya",
+      "department": "SALES",
+      "role": "Sales Trainer",
+      "salary": "46000"
+    },
+    {
+      "id": 41,
+      "name": "Gopal",
+      "department": "TECH",
+      "role": "System Administrator",
+      "salary": "49000"
+    },
+    {
+      "id": 42,
+      "name": "Lavanya",
+      "department": "HR",
+      "role": "Employee Relations",
+      "salary": "41000"
+    },
+    {
+      "id": 43,
+      "name": "Kiran",
+      "department": "FINANCE",
+      "role": "Cost Accountant",
+      "salary": "47000"
+    },
+    {
+      "id": 44,
+      "name": "Malini",
+      "department": "MARKETING",
+      "role": "Event Coordinator",
+      "salary": "36000"
+    },
+    {
+      "id": 45,
+      "name": "Surya",
+      "department": "SALES",
+      "role": "Regional Sales Manager",
+      "salary": "60000"
+    },
+    {
+      "id": 46,
+      "name": "Preethi",
+      "department": "TECH",
+      "role": "Data Scientist",
+      "salary": "62000"
+    },
+    {
+      "id": 47,
+      "name": "Rajesh",
+      "department": "HR",
+      "role": "HR Business Partner",
+      "salary": "58000"
+    },
+    {
+      "id": 48,
+      "name": "Shreya",
+      "department": "FINANCE",
+      "role": "Tax Consultant",
+      "salary": "49000"
+    },
+    {
+      "id": 49,
+      "name": "Balaji",
+      "department": "MARKETING",
+      "role": "Advertising Specialist",
+      "salary": "45000"
+    },
+    {
+      "id": 50,
+      "name": "Monica",
+      "department": "SALES",
+      "role": "Inside Sales Rep",
+      "salary": "37000"
+    },
+    {
+      "id": 51,
+      "name": "Arvind",
+      "department": "TECH",
+      "role": "AI Engineer",
+      "salary": "65000"
+    },
+    {
+      "id": 52,
+      "name": "Gayathri",
+      "department": "HR",
+      "role": "HR Analyst",
+      "salary": "42000"
+    },
+    {
+      "id": 53,
+      "name": "Siddharth",
+      "department": "FINANCE",
+      "role": "Financial Planner",
+      "salary": "51000"
+    },
+    {
+      "id": 54,
+      "name": "Meenakshi",
+      "department": "MARKETING",
+      "role": "Copywriter",
+      "salary": "36000"
+    },
+    {
+      "id": 55,
+      "name": "Vivek",
+      "department": "SALES",
+      "role": "Territory Manager",
+      "salary": "52000"
+    },
+    {
+      "id": 56,
+      "name": "Radha",
+      "department": "TECH",
+      "role": "Software Tester",
+      "salary": "41000"
+    },
+    {
+      "id": 57,
+      "name": "Hari",
+      "department": "HR",
+      "role": "HR Specialist",
+      "salary": "43000"
+    },
+    {
+      "id": 58,
+      "name": "Anusha",
+      "department": "FINANCE",
+      "role": "Credit Analyst",
+      "salary": "46000"
+    },
+    {
+      "id": 59,
+      "name": "Sathish",
+      "department": "MARKETING",
+      "role": "Digital Marketer",
+      "salary": "47000"
+    },
+    {
+      "id": 60,
+      "name": "Pavithra",
+      "department": "SALES",
+      "role": "Sales Support",
+      "salary": "35000"
+    },
+    {
+      "id": 61,
+      "name": "Mohan",
+      "department": "TECH",
+      "role": "Network Engineer",
+      "salary": "50000"
+    },
+    {
+      "id": 62,
+      "name": "Revathi",
+      "department": "HR",
+      "role": "HR Advisor",
+      "salary": "44000"
+    },
+    {
+      "id": 63,
+      "name": "Ganesh",
+      "department": "FINANCE",
+      "role": "Controller",
+      "salary": "60000"
+    },
+    {
+      "id": 64,
+      "name": "Sandhya",
+      "department": "MARKETING",
+      "role": "Creative Director",
+      "salary": "62000"
+    },
+    {
+      "id": 65,
+      "name": "Lokesh",
+      "department": "SALES",
+      "role": "Sales Consultant",
+      "salary": "42000"
+    },
+    {
+      "id": 66,
+      "name": "Indira",
+      "department": "TECH",
+      "role": "Database Administrator",
+      "salary": "53000"
+    },
+    {
+      "id": 67,
+      "name": "Parthiban",
+      "department": "HR",
+      "role": "HR Generalist",
+      "salary": "39000"
+    },
+    {
+      "id": 68,
+      "name": "Sowmya",
+      "department": "FINANCE",
+      "role": "Finance Manager",
+      "salary": "58000"
+    },
+    {
+      "id": 69,
+      "name": "Ashwin",
+      "department": "MARKETING",
+      "role": "Campaign Manager",
+      "salary": "48000"
+    },
+    {
+      "id": 70,
+      "name": "Janani",
+      "department": "SALES",
+      "role": "Sales Associate",
+      "salary": "34000"
+    },
+    {
+      "id": 71,
+      "name": "Murali",
+      "department": "TECH",
+      "role": "Security Engineer",
+      "salary": "56000"
+    },
+    {
+      "id": 72,
+      "name": "Kousalya",
+      "department": "HR",
+      "role": "HR Trainer",
+      "salary": "41000"
+    },
+    {
+      "id": 73,
+      "name": "Pradeep",
+      "department": "FINANCE",
+      "role": "Budget Controller",
+      "salary": "49000"
+    },
+    {
+      "id": 74,
+      "name": "Sharmila",
+      "department": "MARKETING",
+      "role": "Media Planner",
+      "salary": "45000"
+    },
+    {
+      "id": 75,
+      "name": "Nithin",
+      "department": "SALES",
+      "role": "Sales Engineer",
+      "salary": "47000"
+    },
+    {
+      "id": 76,
+      "name": "Uma",
+      "department": "TECH",
+      "role": "Software Architect",
+      "salary": "64000"
+    },
+    {
+      "id": 77,
+      "name": "Sridhar",
+      "department": "HR",
+      "role": "HR Consultant",
+      "salary": "52000"
+    },
+    {
+      "id": 78,
+      "name": "Bhavani",
+      "department": "FINANCE",
+      "role": "Tax Analyst",
+      "salary": "46000"
+    },
+    {
+      "id": 79,
+      "name": "Keshav",
+      "department": "MARKETING",
+      "role": "Creative Writer",
+      "salary": "37000"
+    },
+    {
+      "id": 80,
+      "name": "Aishwarya",
+      "department": "SALES",
+      "role": "Sales Partner",
+      "salary": "39000"
+    },
+    {
+      "id": 81,
+      "name": "Rohit",
+      "department": "TECH",
+      "role": "Machine Learning Engineer",
+      "salary": "65000"
+    },
+    {
+      "id": 82,
+      "name": "Sangeetha",
+      "department": "HR",
+      "role": "HR Officer",
+      "salary": "40000"
+    },
+    {
+      "id": 83,
+      "name": "Dev",
+      "department": "FINANCE",
+      "role": "Financial Controller",
+      "salary": "61000"
+    },
+    {
+      "id": 84,
+      "name": "Priyanka",
+      "department": "MARKETING",
+      "role": "Marketing Analyst",
+      "salary": "43000"
+    },
+    {
+      "id": 85,
+      "name": "Aravind",
+      "department": "SALES",
+      "role": "Sales Director",
+      "salary": "70000"
+    },
+    {
+      "id": 86,
+      "name": "Latha",
+      "department": "TECH",
+      "role": "Software Engineer",
+      "salary": "45000"
+    },
+    {
+      "id": 87,
+      "name": "Sundar",
+      "department": "HR",
+      "role": "HR Supervisor",
+      "salary": "46000"
+    },
+    {
+      "id": 88,
+      "name": "Charan",
+      "department": "FINANCE",
+      "role": "Investment Manager",
+      "salary": "63000"
+    },
+    {
+      "id": 89,
+      "name": "Nandhini",
+      "department": "MARKETING",
+      "role": "Marketing Coordinator",
+      "salary": "38000"
+    },
+    {
+      "id": 90,
+      "name": "Vishal",
+      "department": "SALES",
+      "role": "Sales Executive",
+      "salary": "36000"
+    },
+    {
+      "id": 91,
+      "name": "Keerthi",
+      "department": "TECH",
+      "role": "Data Engineer",
+      "salary": "57000"
+    },
+    {
+      "id": 92,
+      "name": "Raghini",
+      "department": "HR",
+      "role": "HR Recruiter",
+      "salary": "35000"
+    },
+    {
+      "id": 93,
+      "name": "Aditya",
+      "department": "FINANCE",
+      "role": "Finance Analyst",
+      "salary": "48000"
+    },
+    {
+      "id": 94,
+      "name": "Harsha",
+      "department": "MARKETING",
+      "role": "Content Strategist",
+      "salary": "46000"
+    },
+    {
+      "id": 95,
+      "name": "Shivani",
+      "department": "SALES",
+      "role": "Sales Coordinator",
+      "salary": "37000"
+    },
+    {
+      "id": 96,
+      "name": "Tejas",
+      "department": "TECH",
+      "role": "Software Developer",
+      "salary": "44000"
+    },
+    {
+      "id": 97,
+      "name": "Anitha",
+      "department": "HR",
+      "role": "HR Executive",
+      "salary": "39000"
+    },
+    {
+      "id": 98,
+      "name": "Krishna",
+      "department": "FINANCE",
+      "role": "Auditor",
+      "salary": "50000"
+    },
+    {
+      "id": 99,
+      "name": "Pallavi",
+      "department": "MARKETING",
+      "role": "Brand Manager",
+      "salary": "55000"
+    },
+    {
+      "id": 100,
+      "name": "Sanjana",
+      "department": "SALES",
+      "role": "Sales Representative",
+      "salary": "34000"
+    },
+    {
+      "id": 101,
+      "name": "Sanakyan",
+      "department": "TECH",
+      "role": "UI Designer",
+      "salary": "42000"
+    }
+  ]
+}
